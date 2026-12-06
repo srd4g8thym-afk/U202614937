@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于本站：设计说明与制作过程 | 曲阜 · 东方圣城</title>
+<meta name="description" content="本站的定位、技术实现、文件结构与资料来源说明，以及作者信息。">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="../index.html">
+      <span class="logo-seal">曲</span>
+      <span class="logo-text"><strong>东方圣城</strong><span>Qufu · Shandong</span></span>
+    </a>
+    <nav class="nav">
+      <a href="../index.html">首页</a>
+      <a href="san-kong.html">三孔</a>
+      <a href="nishan.html">尼山圣境</a>
+      <a href="food.html">曲阜味道</a>
+      <a href="travel.html">出行攻略</a>
+      <a href="about.html" class="active">关于本站</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-head">
+  <img src="../image/kongfu.svg" alt="孔府门楼插画">
+  <div class="mask"></div>
+  <div class="copy">
+    <div class="crumb"><a href="../index.html">首页</a> ／ 关于本站</div>
+    <h1>关于本站</h1>
+    <p>一个用 HTML 与 CSS 手写出来的课程作业，也是一次关于“怎么讲一座城”的练习。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">About this site</div>
+      <h2>为什么做曲阜</h2>
+    </div>
+    <p class="lead">选题的时候想过很多方向，最后还是选了曲阜。一是因为它的故事足够厚，两千五百年里任何一个切片都能写成一段；二是因为它离“日常”不远——三孔之外，还有街边的熏豆腐、银杏和晚自习后的路灯。我希望这个站点不是一份景点说明书，而是一次有温度的转述：把史书里的句子，翻译成一个人愿意读下去的话。</p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Pages</div>
+      <h2>本站的六个页面</h2>
+      <p>主页之外有五个分页面，每页都可以通过顶部导航或页脚回到主页。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>表 7　页面清单</caption>
+        <thead><tr><th>页面</th><th>文件名</th><th>主要内容</th></tr></thead>
+        <tbody>
+          <tr><td><a href="../index.html">首页</a></td><td>index.html</td><td>城市简介、三孔速览、论语引言、站点入口</td></tr>
+          <tr><td><a href="san-kong.html">三孔</a></td><td>web/san-kong.html</td><td>孔庙、孔府、孔林的来历、格局与看点</td></tr>
+          <tr><td><a href="nishan.html">尼山圣境</a></td><td>web/nishan.html</td><td>尼山与孔子诞生地传说、大学堂、孔子博物馆、大事简表</td></tr>
+          <tr><td><a href="food.html">曲阜味道</a></td><td>web/food.html</td><td>孔府菜、市井小吃、一桌菜的搭配建议</td></tr>
+          <tr><td><a href="travel.html">出行攻略</a></td><td>web/travel.html</td><td>交通、门票、路线图、一日与两日行程</td></tr>
+          <tr><td><a href="about.html">关于本站</a></td><td>web/about.html</td><td>选题说明、技术实现、文件结构、资料来源</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="split">
+      <div class="split-body">
+        <div class="sub">TECHNOLOGY</div>
+        <h3>技术实现</h3>
+        <p>整站只用 HTML5 与 CSS3，没有引入任何前端框架、组件库或 JavaScript 插件，所有页面都是逐行手写的静态文件。</p>
+        <p>样式集中在一个外部样式表 <strong>css/style.css</strong> 中，通过 CSS 变量统一管理主色、字体与圆角；布局以 Flexbox 与 Grid 为主，配合 <code>clamp()</code> 让字号随视口平滑变化；在 900px 与 640px 两个断点上做了响应式适配，手机上导航与卡片会自动改为单列。</p>
+        <p>页面结构使用 <code>header</code>、<code>nav</code>、<code>section</code>、<code>article</code>、<code>footer</code> 等语义标签，图片均带 <code>alt</code> 描述，表格使用 <code>caption</code> 与 <code>thead</code>，兼顾可读性与无障碍。</p>
+        <p>所有图片都是自己用矢量绘制的 SVG 插画（飞檐、斗拱、银杏、古柏、石灯等元素），因此文件小、放大不失真，也不存在版权问题。</p>
+      </div>
+      <div class="split-media">
+        <img src="../image/lunyu.svg" alt="《论语·学而》竖排书页插画">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Structure</div>
+      <h2>文件结构</h2>
+      <p>主文件夹为 MyWeb，图片与分页面分别放在 image、web 两个子文件夹中，页面之间的链接全部使用相对路径。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <caption>表 8　目录与文件</caption>
+        <thead><tr><th>路径</th><th>说明</th></tr></thead>
+        <tbody>
+          <tr><td>MyWeb/index.html</td><td>主页</td></tr>
+          <tr><td>MyWeb/web/</td><td>五个分页面：san-kong、nishan、food、travel、about</td></tr>
+          <tr><td>MyWeb/image/</td><td>十张自绘 SVG 插画（主视觉、建筑、美食、路线图等）</td></tr>
+          <tr><td>MyWeb/css/style.css</td><td>整站样式表</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Sources</div>
+      <h2>资料来源与声明</h2>
+    </div>
+    <p>页面中的历史信息主要参考《史记·孔子世家》《论语》等典籍，以及中国孔子网、曲阜市人民政府网站、联合国教科文组织世界遗产中心关于“曲阜孔庙、孔林和孔府”的公开介绍；票务、交通、开放时间等信息来自公开旅游资料。</p>
+    <p>所有文字均由本人重新组织撰写，未直接复制网页原文；插画为本人绘制的原创矢量图形，未使用任何下载的网页模板或图片素材。文中数据可能存在时效性差异，具体以官方最新公告为准。</p>
+    <div class="tips" style="margin-top:22px;">
+      <h4>作者信息</h4>
+      <ul>
+        <li>姓名：霍政廷　班级：计算机类2602班　学号：U202614937</li>
+        <li>院系：华中科技大学 计算机科学与技术学院</li>
+        <li>课程：《新生实践课》 WEB 设计基础（HTML &amp; CSS），2026 年 11 月</li>
+        <li>完成时间：2026 年 12 月</li>
+      </ul>
+    </div>
+    <p style="margin-top:24px;"><a class="btn btn-line" href="../index.html">← 返回首页</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>曲阜 · 东方圣城</h4>
+        <p>一个关于孔子故里的个人网页作品。文字为原创整理，插画为手工绘制的矢量图。</p>
+        <p class="note" style="color:rgba(244,236,216,0.55);">课程：《新生实践课》 · WEB 设计基础（HTML &amp; CSS）</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul class="footer-links">
+          <li><a href="../index.html">首页</a></li>
+          <li><a href="san-kong.html">三孔</a></li>
+          <li><a href="nishan.html">尼山圣境</a></li>
+          <li><a href="food.html">曲阜味道</a></li>
+          <li><a href="travel.html">出行攻略</a></li>
+          <li><a href="about.html">关于本站</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>制作信息</h4>
+        <p>计算机类2602班　霍政廷</p>
+        <p>学号：U202614937</p>
+        <p>华中科技大学 · 计算机科学与技术学院</p>
+      </div>
+    </div>
+    <div class="copyright">© 2026 霍政廷　本网页为课程作业，仅供学习交流使用。</div>
+  </div>
+</footer>
+
+</body>
+</html>
